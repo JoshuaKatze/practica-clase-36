@@ -1,0 +1,87 @@
+BITÁCORA DE TERMINAL - CLASE 36
+Nombre del estudiante: Joshua Daniel Fernandez Castro
+
+Fecha: 14 de junio de 2026
+
+Clase: Clase 36
+
+Entorno usado: Terminal Debian Linux
+
+1. ¿Qué es un sistema operativo?
+Respuesta: Software que administra el hardware y permite usar la computadora.
+
+2. ¿Qué es el código abierto?
+Respuesta: Software que se puede ver, modificar y compartir libremente.
+
+3. ¿Qué significa soberanía tecnológica?
+Respuesta: Tener el control propio sobre la tecnología sin depender de terceros.
+
+4. ¿Qué es Linux?
+Respuesta: El núcleo libre sobre el que se crean sistemas operativos.
+
+5. ¿Qué es Debian?
+Respuesta: Una distribución de Linux comunitaria, muy estable y libre.
+
+6. ¿Qué es un servidor?
+Respuesta: Computadora que guarda datos y atiende servicios en red.
+
+7. ¿Qué es una terminal?
+Respuesta: Interfaz de texto para dar órdenes al sistema con comandos.
+
+8. Comandos ejecutados y resultado observado:
+whoami -> Muestra el usuario actual.
+
+hostname -> Muestra el nombre del equipo.
+
+date -> Muestra la fecha y hora.
+
+pwd -> Muestra la ruta de la carpeta actual.
+
+ls -> Lista archivos y carpetas visibles.
+
+ls -la -> Lista todos los archivos con detalles y ocultos.
+
+mkdir practica-linux -> Crea la carpeta "practica-linux".
+
+cd practica-linux -> Entra a la carpeta "practica-linux".
+
+touch notas.txt -> Crea el archivo vacío "notas.txt".
+
+echo "Mi primera practica..." > notas.txt -> Guarda ese texto en el archivo.
+
+cat notas.txt -> Muestra el contenido del archivo en pantalla.
+
+cp notas.txt copia-notas.txt -> Saca una copia del archivo.
+
+mv copia-notas.txt notas-renombradas.txt -> Cambia el nombre del archivo.
+
+mkdir respaldo -> Crea la carpeta "respaldo".
+
+mv notas-renombradas.txt respaldo/ -> Mueve el archivo a la carpeta respaldo.
+
+df -h -> Muestra el espacio libre en disco.
+
+free -h -> Muestra el uso de memoria RAM.
+
+uname -a -> Muestra datos del sistema y del kernel.
+
+history -> Muestra la lista de comandos usados antes.
+
+ip a -> Muestra las direcciones IP del equipo.
+
+top -> Muestra los procesos y consumo en tiempo real.
+
+9. ¿Qué comando me pareció más útil y por qué?
+Respuesta: pwd, porque evita errores al confirmar exactamente dónde estoy parado.
+
+10. ¿Qué aprendí sobre el uso responsable de la terminal?
+Respuesta: Que no pide confirmación visual; hay que estar seguro de lo que se escribe.
+
+11. ¿Qué información no debo publicar en capturas o evidencias?
+Respuesta: Contraseñas, IPs públicas, tokens de acceso o rutas privadas.
+
+12. ¿Qué cuidados debo tener al trabajar en un servidor?
+Respuesta: No borrar nada, evitar el uso de sudo sin permiso y no apagar procesos ajenos.
+
+13. ¿Cómo se relaciona la terminal con la soberanía tecnológica?
+Respuesta: Da control total del software libre sin atarse a licencias dueñas de empresas.
